@@ -1,0 +1,2 @@
+Known bugs or glitches
+- open the symbolic pane on exampleSafePeelUsedAfter decompiled takes ages. May be it does not loop. I stopped it before.
